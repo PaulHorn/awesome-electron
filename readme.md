@@ -99,6 +99,7 @@ Made with Electron.
 - [Insomnia](https://github.com/getinsomnia/insomnia) - Create and manage HTTP requests.
 - [Tusk](https://github.com/champloohq/tusk) - Unofficial Evernote app.
 - [Buttercup Desktop](https://github.com/buttercup/buttercup-desktop) - Password manager.
+- [Cate](https://github.com/0-AI-UG/cate) - Infinite canvas IDE where editors, terminals, browsers and AI agents float as draggable nodes.
 - [Mailspring](https://github.com/Foundry376/Mailspring) - Extensible email client. (Fork of Nylas Mail)
 - [Headset](https://github.com/headsetapp/headset-electron) - Discover, collect, and listen to music from YouTube.
 - [Nuclear](https://github.com/nukeop/nuclear) - Music player that streams from free sources.
